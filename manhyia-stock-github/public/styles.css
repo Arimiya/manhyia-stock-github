@@ -1,0 +1,13 @@
+body { font-family: Arial, sans-serif; margin: 12px; }
+header { display:flex; justify-content:space-between; align-items:center; }
+h1 { margin: 0 0 12px 0; }
+.center { max-width:360px; margin:40px auto; }
+.search { margin-bottom: 10px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 8px; border: 1px solid #ddd; text-align: left; }
+.alert { margin-bottom: 10px; color: #b71c1c; font-weight: bold; }
+button { cursor: pointer; padding:6px 10px; }
+.modal { position: fixed; top:0; left:0; right:0; bottom:0; display:flex; align-items:center; justify-content:center; background: rgba(0,0,0,0.4); }
+.modal-content { background:#fff; padding:16px; border-radius:8px; width:90%; max-width:480px; }
+.modal-actions { margin-top:12px; text-align:right; }
+#userBar { font-size:14px; }

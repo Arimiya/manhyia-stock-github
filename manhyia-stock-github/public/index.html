@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Manhyia Hospital Stock</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Manhyia Hospital Stock</h1>
+    <div id="userBar"></div>
+  </header>
+  <main>
+    <div class="search">
+      <input id="q" placeholder="Search items..." />
+      <button id="btnSearch">Search</button>
+      <button id="btnRefresh">Refresh</button>
+      <button id="btnAdd" style="display:none">Add Item</button>
+    </div>
+    <div id="lowStock" class="alert"></div>
+    <table id="itemsTable">
+      <thead><tr><th>Name</th><th>Category</th><th>Qty</th><th>Reorder</th><th>Actions</th></tr></thead>
+      <tbody></tbody>
+    </table>
+
+    <div id="modal" class="modal" style="display:none">
+      <div class="modal-content">
+        <h3 id="modalTitle">Modal</h3>
+        <div id="modalBody"></div>
+        <div class="modal-actions">
+          <button id="modalCancel">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
